@@ -14,9 +14,9 @@
     <name>spring-7-webapp</name>
     <description>Spring 7 Web App</description>
 
-    <properties>
-        <java.version>25</java.version>
-    </properties>
+<properties>
+    <java.version>17</java.version>
+</properties>
 
     <dependencies>
         <dependency>
